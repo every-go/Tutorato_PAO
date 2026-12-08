@@ -18,7 +18,7 @@ https://t.me/joinchat/ARA4LUOb23OjGAeyqCyvWg
 |  17 novembre | 10:30-12:30 |   2AB40  |
 |  24 novembre | 10:30-12:30 |   2AB40  |
 |  01 dicembre | 10:30-12:30 |   2AB40  |
-|  15 dicembre | 10:30-12:30 |   1BC45  |
+|  11 dicembre | 10:30-12:30 |   2BC30  |
 |  12 gennaio  | 10:30-12:30 |   2AB40  |
 
 ## Materiale di riferimento per altri esercizi
