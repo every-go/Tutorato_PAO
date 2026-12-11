@@ -89,7 +89,7 @@
 
   int main(){
     try { F(); }
-    catch(const Problema& p) { cerr << "catturata nel main"; }   // match trovato qui
+    catch(const Problema& p) { cerr << "Riccardo ha rubato il formaggio"; }   // match trovato qui
   }
   ```
 ]
